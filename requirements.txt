@@ -1,4 +1,4 @@
-yt-dlp==2026.11.23
+yt-dlp==2026.12.6
 CTkMessagebox==2.7
 pywinstyles==1.8
 customtkinter==6.0.0
